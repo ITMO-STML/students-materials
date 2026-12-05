@@ -1,0 +1,94 @@
+date,holiday_id,name,theme,symbol
+2026-12-01,mathematician,День математика,math,➗
+2026-12-01,antarctica,День Антарктиды,penguin,🐧
+2026-12-01,hockey,Всероссийский день хоккея,hockey,🏒
+2026-12-02,model_railway,День модельных железных дорог,train,🚆
+2026-12-02,computer_literacy,Всемирный день компьютерной грамотности,computer,💻
+2026-12-02,2d_artists,День 2D-художников,palette,🎨
+2026-12-03,lawyer,День юриста,scales,⚖
+2026-12-03,passenger,Всероссийский день пассажира,train,🚆
+2026-12-03,sms,День рождения SMS,phone,📱
+2026-12-04,cheetah,Международный день гепарда,cheetah,🐆
+2026-12-04,informatics,День информатики,computer,💻
+2026-12-04,santa_letters,День писем Деду Морозу,letter,✉
+2026-12-05,volunteer,День добровольца,heart,♥
+2026-12-05,turkish_coffee,День турецкого кофе,coffee,☕
+2026-12-05,soil,Всемирный день почв,sprout,🌱
+2026-12-06,perm,День Пермского края,landscape,🏞
+2026-12-06,microwave,День рождения микроволновой печи,microwave,🍲
+2026-12-06,santa_birthday,День рождения Санта-Клауса,santa,🎅
+2026-12-07,hermitage,День Эрмитажа,museum,🏛
+2026-12-07,civil_aviation,Международный день гражданской авиации,plane,✈
+2026-12-07,sleep_lovers,День любителей поспать,pillow,🛏
+2026-12-08,russian_song,День русской песни,music,🎵
+2026-12-08,time_traveler,День путешественника во времени,clock,🕒
+2026-12-08,artist,Международный день художника,palette,🎨
+2026-12-09,ginger_tea,День имбирного чая,tea,🍵
+2026-12-09,computer_mouse,День рождения компьютерной мыши,computer_mouse,🖱
+2026-12-09,christmas_card,День рождественской открытки,postcard,💌
+2026-12-10,suspended_coffee,День подвешенного кофе,coffee,☕
+2026-12-10,nobel,Нобелевский день,medal,🏅
+2026-12-10,animal_rights,Международный день прав животных,paw,🐾
+2026-12-11,tango,Международный день танго,dance,💃
+2026-12-11,mountains,Международный день гор,mountains,⛰
+2026-12-11,soyka,Сойкин день,jay,🐦
+2026-12-12,constitution,День Конституции России,book,📖
+2026-12-12,heavy_metal,День хеви-метала,electric_guitar,🎸
+2026-12-12,gingerbread_house,День пряничного домика,gingerbread_house,🏠
+2026-12-13,bear,День медведя,bear,🐻
+2026-12-13,editor,День главного редактора,pen,🖋
+2026-12-13,violin,День скрипки,violin,🎻
+2026-12-14,bashkir_language,День башкирского языка,book,📖
+2026-12-14,monkey,Международный день обезьян,monkey,🐒
+2026-12-14,knitting,День вязания,yarn,🧶
+2026-12-15,tea,День чая,tea,🍵
+2026-12-15,cupcake,День капкейков,cupcake,🧁
+2026-12-15,esperanto,День Заменгофа,book,📖
+2026-12-16,summits,День покорения вершин,mountains,⛰
+2026-12-16,shaggy,День лохматых,dog,🐕
+2026-12-16,chocolate_covered,День всего в шоколаде,chocolate,🍫
+2026-12-17,courier,День курьера,parcel,📦
+2026-12-17,maple_syrup,День кленового сиропа,maple_leaf,🍁
+2026-12-17,morning_illusions,Праздник утренних иллюзий,sunrise,🌅
+2026-12-18,arabic,Всемирный день арабского языка,book,📖
+2026-12-18,registry_office,День работников ЗАГСа,rings,💍
+2026-12-18,bake_cookies,День выпечки печенья,cookie,🍪
+2026-12-19,supplier,День снабженца,parcel,📦
+2026-12-19,evergreen,День вечнозелёных растений,fir_tree,🎄
+2026-12-19,st_nicholas_dec19,День святителя Николая,candle,🕯
+2026-12-20,solidarity,Международный день солидарности людей,heart,♥
+2026-12-20,carols,День колядок,music,🎵
+2026-12-20,unlucky,День неудачника,clover,🍀
+2026-12-21,winter_solstice,День зимнего солнцестояния,sunrise,🌅
+2026-12-21,basketball,Всемирный день баскетбола,basketball,🏀
+2026-12-21,crossword,День рождения кроссворда,crossword,🔠
+2026-12-22,energy,День энергетика,light_bulb,💡
+2026-12-22,bard_song,День бардовской песни,guitar,🎸
+2026-12-22,cookie_exchange,День обмена печеньем,cookie,🍪
+2026-12-23,snowboard,Всемирный день сноубординга,snowboard,🏂
+2026-12-23,long_range_aviation,День дальней авиации,plane,✈
+2026-12-23,family_roots,День семейных корней,family_tree,🌳
+2026-12-24,decorate_tree,День украшения ёлки,fir_tree,🎄
+2026-12-24,mitten,День варежки,mittens,🧤
+2026-12-24,eggnog,День эгг-нога,mug,🥛
+2026-12-25,christmas,Рождество у западных христиан,star,⭐
+2026-12-25,pumpkin_pie,День тыквенного пирога,pie,🥧
+2026-12-25,alphabet_no_l,День алфавита без буквы L,letters,🔤
+2026-12-26,gifts,День подарков,gift,🎁
+2026-12-26,thank_you_letter,День благодарственного письма,letter,✉
+2026-12-26,kwanzaa,Начало Кванзаа,candles,🕎
+2026-12-27,rescue_worker,День спасателя,life_ring,🛟
+2026-12-27,paper_snowflake,День бумажной снежинки,snowflake,❄
+2026-12-27,epidemic_preparedness,Международный день противоэпидемической готовности,shield,🛡
+2026-12-28,cinema,Международный день кино,film,🎬
+2026-12-28,chocolate_candy,День шоколадных конфет,chocolate,🍫
+2026-12-28,call_friend,День звонка другу,phone,📱
+2026-12-29,cello,Международный день виолончели,cello,🎻
+2026-12-29,tick_tock,День «Тик-так»,clock,🕒
+2026-12-29,forgotten_thanks,День розыска забытых благодарностей,letter,✉
+2026-12-30,gift_wrap,День упаковки подарков,gift,🎁
+2026-12-30,bacon,День бекона,bacon,🥓
+2026-12-30,last_minute_changes,День неожиданных перемен в последнюю минуту,clock,🕒
+2026-12-31,new_year_eve,Канун Нового года,fireworks,🎆
+2026-12-31,champagne,День шампанского,champagne,🍾
+2026-12-31,world_peace_meditation,День медитации о мире на планете,dove,🕊
